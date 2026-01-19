@@ -47,6 +47,7 @@
 - [ARES](https://github.com/phoenixcodeforces-blip)
 - [ASaHi Chin](https://github.com/Cxlyq)
 - [yashasvi Lamba ](https://github.com/Yashasvi767)
+- [Sushit Lal Pakrashy](https://github.com/Sushit-prog)
 - [vismitha]
 - [xjw]
 - [vondar](https://github.com/vondar)
@@ -887,6 +888,7 @@
 - [Srinivasan Baskaran](https://github.com/spiritedman4)
 - [Sriram Ettikala](https://github.com/caals666)
 - [Stephen Ng](https://github.com/snust)
+- [Stargazzer] (https://github.com/Parribesh/first-contributions)
 - [Subodh Kumar Swain](https://github.com/Subodg-12)
 - [Sudarshan Dongre](https://github.com/SudWasatch)
 - [Sudi Williams](https://github.com/sudi-W)
@@ -1245,5 +1247,6 @@
 - [Makis](https://github.com/makishart)
 - [Aman Singh](https://github.com/Amankumarsingh23)
 - [Jeevan Yewale](https://github.com/JeevanYewale)
+- [Mark Jason Espelita](https://github.com/mjespelita)
 
 
